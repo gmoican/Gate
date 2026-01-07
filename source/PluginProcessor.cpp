@@ -224,8 +224,8 @@ bool GateProcessor::hasEditor() const
 
 juce::AudioProcessorEditor* GateProcessor::createEditor()
 {
-    // return new PluginEditor (*this);
-    return new juce::GenericAudioProcessorEditor (*this);
+    return new PluginEditor (*this);
+    // return new juce::GenericAudioProcessorEditor (*this);
 }
 
 //==============================================================================
